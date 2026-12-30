@@ -7,3 +7,5 @@ node_modules/
 dist/
 .angular/
 *.log
+# compiled output (tsc)
+concepts/**/*.js
